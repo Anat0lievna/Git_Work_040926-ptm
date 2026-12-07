@@ -3,11 +3,11 @@
 # Запрос исходной и целевой директории у пользователя
 
 # Запрос расширения файлов, которые нужно скопировать
-read -p "Enter file extension: " file_extension
+read -p "Enter the file extension without the dot (e.g., txt): " file_extension
 while [ -z "$file_extension" ]
 do
     echo "Error: The request cannot be empty."
-    read -p "Enter file extension: " file_extension
+    read -p "Enter the file extension without the dot (e.g., txt): " file_extension
 done
 # Запросить новое расширение для файлов.
 
