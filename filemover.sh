@@ -4,6 +4,11 @@
 
 # Запрос расширения файлов, которые нужно скопировать
 read -p "Enter file extension: " file_extension
+while [ -z "$file_extension" ]
+do
+    echo "Error: The request cannot be empty."
+    read -p "Enter file extension: " file_extension
+done
 # Запросить новое расширение для файлов.
 
 # Проверка существования исходной директории и целевой директории
