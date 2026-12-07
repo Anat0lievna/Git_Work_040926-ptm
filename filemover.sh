@@ -41,6 +41,7 @@ do
     read -p "Enter the file extension without the dot (e.g., txt): " file_extension
 done
 # Запросить новое расширение для файлов.
+read -p "Введите новое расширение файлов: " new_file_extension
 
 # Проверка существования исходной директории и целевой директории
 
