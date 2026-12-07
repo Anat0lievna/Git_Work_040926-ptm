@@ -4,7 +4,7 @@
 
 # Запрос расширения файлов, которые нужно скопировать
 read -p "Enter the file extension without the dot (e.g., txt): " file_extension
-while [ -z "$file_extension" ]
+while [[ -z "$file_extension" || "$file_extension" == *.* ]]
 do
     echo "Error: The request cannot be empty."
     read -p "Enter the file extension without the dot (e.g., txt): " file_extension
