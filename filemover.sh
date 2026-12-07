@@ -6,7 +6,14 @@
 read -p "Enter the file extension without the dot (e.g., txt): " file_extension
 while [[ -z "$file_extension" || "$file_extension" == *.* ]]
 do
-    echo "Error: The request cannot be empty."
+    if [[ -z "$file_extension" ]]
+    then
+        echo "Error: The request cannot be empty."
+    elif [[ "$file_extension" == *.* ]]
+    then 
+        echo "Error: The file extension cannot contain dots."
+    fi
+
     read -p "Enter the file extension without the dot (e.g., txt): " file_extension
 done
 # Запросить новое расширение для файлов.
