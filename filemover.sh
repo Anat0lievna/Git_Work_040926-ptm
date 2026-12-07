@@ -1,7 +1,7 @@
  #!/bin/bash
 
 # Запрос исходной и целевой директории у пользователя
- while  True; do 
+ while  true; do 
 	read -p "Введите исходную директорию: " source_directory
  	if [ -z  "$source_directory" ]; then
          echo "Вы не ввели исходную директорию! Поле не может быть пустым!"
@@ -13,7 +13,7 @@
 	fi
 	break
  done	
- while True; do
+ while true; do
 	read -p "Введите целевую директорию!" target_directory
 	 if [ -z  "$target_directory" ]; then
           echo "Введите целевую директорию! Поле не может быть пустым!"
@@ -82,7 +82,7 @@ echo "$matching_files"
 
 
 files=$(find "$source_directory" -type f -name "*.$file_extension")
-cp $files "$target_destination"
+cp $files "$target_directory"
 echo "$files"
 
 
