@@ -88,3 +88,15 @@ echo "$files"
 
 # Архивация исходных файлов.
 
+# Получаем текущую дату в формате YYYY-MM-DD
+current_date=$(date +%Y-%m-%d)
+
+# Формируем полный путь и имя архива
+archive_name="old_files_${current_date}.tar.gz"
+archive_path="${target_directory}/${archive_name}"
+
+echo "Архивация файлов..."
+tar -czf "$archive_path" "$source_directory" "*.${file_extension}"
+find "$source_directory" -maxdepth 1 -type f -name "*.${file_extension}" -delete
+
+echo "Готово! Файлы упакованы в $archive_path и удалены из исходной директории."
