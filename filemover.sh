@@ -79,5 +79,12 @@ echo "$matching_files"
 
 # Копирование файлов с указанным расширением в целевую директорию
 
+
+
+files=$(find "$source_directory" -type f -name "*.$file_extension")
+cp $files "$target_destination"
+echo "$files"
+
+
 # Архивация исходных файлов.
 
